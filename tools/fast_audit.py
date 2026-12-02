@@ -286,18 +286,16 @@ def audit():
             print(f"❌ [HTML 空白行膨脹] {f} 包含連續超過 5 行的空白換行，會稀釋 Code-to-Text Ratio")
             errors += 1
 
-    # 10. [Resend / reCAPTCHA 必達保證] 所有知識庫文章表單必須掛載 g-recaptcha
+    # 10. [Zero-Friction RFQ] 確認全站已移除易破版之可視 g-recaptcha 框
     for f in all_html:
         if not is_public_page(f):
-            continue
-        if not os.path.basename(f).startswith("knowledge-"):
             continue
         with open(f, "r", encoding="utf-8") as fp:
             c = fp.read()
         if 'http-equiv="refresh"' in c:
             continue
-        if 'id="general-submit-btn"' in c and 'g-recaptcha' not in c:
-            print(f"❌ [發信斷路: 缺漏 reCAPTCHA] {f} 缺少 g-recaptcha，將跳過 EmailJS/Resend 發信")
+        if 'g-recaptcha' in c:
+            print(f"❌ [表單破版風險] {f} 仍包含可視 g-recaptcha 框，請移除以免載入失敗造成破版")
             errors += 1
 
     # 11. [GSC Indexing Guard] 知識庫文章站內連入權重檢查 (同語系 In-links >= 3，防範「已檢索-尚未建立索引」)

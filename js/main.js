@@ -247,12 +247,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         };
         document.body.appendChild(s1);
-
-        const s2 = document.createElement('script');
-        s2.src = 'https://www.google.com/recaptcha/api.js';
-        s2.async = true;
-        s2.defer = true;
-        document.body.appendChild(s2);
     }
 
     const contactSection = document.getElementById('contact') || document.getElementById('rfq-section') || document.getElementById('general-contact-form');
@@ -1144,12 +1138,6 @@ document.addEventListener('DOMContentLoaded', () => {
             if (targetContent) {
                 targetContent.style.display = 'block';
                 targetContent.classList.add('active');
-                const hiddenRecaptcha = targetContent.querySelector('.g-recaptcha');
-                if (hiddenRecaptcha && hiddenRecaptcha.innerHTML.trim() === '' && typeof grecaptcha !== 'undefined' && typeof grecaptcha.render === 'function') {
-                    try {
-                        grecaptcha.render(hiddenRecaptcha, { sitekey: hiddenRecaptcha.getAttribute('data-sitekey') });
-                    } catch (err) {}
-                }
             }
         });
     });
