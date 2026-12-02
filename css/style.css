@@ -387,6 +387,14 @@
 .btn-nav-cta:hover {
     transform: scale(1.05) !important;
 }
+@media (max-width: 968px) {
+    .nav-links {
+        display: none !important;
+    }
+    .hamburger {
+        display: flex !important;
+    }
+}
 
 /* ==========================================================================
    Language Switcher & Selector (High Contrast & Clean Visibility)
