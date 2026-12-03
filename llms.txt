@@ -4,7 +4,7 @@
 
 ## Core Capabilities
 - **LSR Liquid Silicone Rubber Injection Molding**: Precision medical, food-grade (US FDA / EU LFGB), optical, and high-consistency parts.
-- **Solid Silicone (HCR) Compression Molding**: Vacuum compression molding for custom seals, gaskets, industrial vibration dampers, and keypads.
+- **Solid Silicone (HCR) Compression Molding**: Vacuum compression molding for custom seals, gaskets, industrial silicone/rubber feet, custom O-rings, and keypads.
 - **Silicone Overmolding (Insert Molding)**: Silicone-to-metal (iron, aluminum, stainless steel, brass) and silicone-to-engineering-plastic (PC, PA) bonding.
 - **Self-Lubricating (Oil-Bleeding) Silicone**: Low-friction wire harness seals and waterproof connector plugs for automotive and UAV applications.
 - **Specialty Elastomers**: Fluorosilicone (FVMQ), Viton (FKM), and conductive silicone keypads.
@@ -21,4 +21,4 @@
 - **Email (Primary Written Engineering Support - EN / JA / ZH)**: andy_hsu@jun-hsiang.com.tw
 - **Factory Address**: No. 3, Lane 345, Xinshu Rd., Xinzhuang Dist., New Taipei City 242, Taiwan
 - **Phone (Domestic / NAP Verification)**: +886-2-2203-9918
-- **NDA & Compliance**: Mutual NDA available prior to 2D/3D CAD (.STEP, .IGES, .DWG, .PDF) review. Taiwan Certificate of Origin (Non-China Supply Chain) available.
+- **Commercial Terms & NDA**: Small-batch / Low-MOQ OEM orders welcome; FOB Taiwan shipping terms; 100% client-owned tooling upon full payment; standard mutual NDA available prior to 2D/3D CAD (.STEP, .IGES, .DWG, .PDF) review.
