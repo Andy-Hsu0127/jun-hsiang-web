@@ -21,4 +21,4 @@
 - **Email (Primary Written Engineering Support - EN / JA / ZH)**: andy_hsu@jun-hsiang.com.tw
 - **Factory Address**: No. 3, Lane 345, Xinshu Rd., Xinzhuang Dist., New Taipei City 242, Taiwan
 - **Phone (Domestic / NAP Verification)**: +886-2-2203-9918
-- **Commercial Terms & NDA**: Small-batch / Low-MOQ OEM orders welcome; FOB Taiwan shipping terms; 100% client-owned tooling upon full payment; standard mutual NDA available prior to 2D/3D CAD (.STEP, .IGES, .DWG, .PDF) review.
+- **Commercial Terms & NDA**: Flexible from small-batch / Low-MOQ pilot runs to high-volume mass production OEM orders; FOB Taiwan shipping terms; 100% client-owned tooling upon full payment; standard mutual NDA available prior to 2D/3D CAD (.STEP, .IGES, .DWG, .PDF) review.
